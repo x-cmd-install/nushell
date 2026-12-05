@@ -14,11 +14,11 @@ x install nushell
 
 ## Code insight
 
-Total: **446,707** lines of code across **2166** files in the top 5 languages.
+Total: **447,013** lines of code across **2166** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 442,315 | 14,820 | 50,308 | 2021 |
+| Rust | 442,621 | 14,825 | 50,326 | 2021 |
 | Toml | 2,250 | 128 | 335 | 57 |
 | Json | 624 | 0 | 4 | 53 |
 | Yaml | 539 | 39 | 44 | 33 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.117.0` (2026-11-10)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 41,284 · **Forks**: 2,376 · **Open issues**: 7,447 · **Contributors**: 950
+- **Stars**: 41,308 · **Forks**: 2,380 · **Open issues**: 7,451 · **Contributors**: 951
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 9657 · **Open PRs**: 56 · **Closed issues**: 6808 · **Open issues**: 639 · **Commits**: 12326
+- **Releases**: 128 · **Merged PRs**: 9660 · **Open PRs**: 60 · **Closed issues**: 6811 · **Open issues**: 640 · **Commits**: 12329
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 174 | 32 | 40 | 11 | 213 |
-| last60d | 2026-10-05 | 1 | 348 | 40 | 82 | 32 | 406 |
-| 90d | 2026-09-05 | 3 | 466 | 45 | 118 | 41 | 524 |
-| last180d | 2026-06-07 | 7 | 826 | 54 | 217 | 78 | 882 |
-| 360d | 2025-12-09 | 13 | 1467 | 56 | 474 | 158 | 1575 |
-| last720d | 2024-12-14 | 26 | 2602 | 56 | 1204 | 333 | 2634 |
+| 30d | 2026-11-05 | 1 | 163 | 36 | 41 | 9 | 216 |
+| last60d | 2026-10-06 | 1 | 347 | 43 | 80 | 34 | 409 |
+| 90d | 2026-09-06 | 3 | 467 | 49 | 120 | 43 | 527 |
+| last180d | 2026-06-08 | 7 | 824 | 58 | 218 | 79 | 885 |
+| 360d | 2025-12-10 | 13 | 1469 | 60 | 475 | 159 | 1578 |
+| last720d | 2024-12-15 | 26 | 2600 | 60 | 1205 | 334 | 2636 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for nushell lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:12:08Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:26:07Z._
