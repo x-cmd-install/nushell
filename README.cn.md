@@ -14,12 +14,12 @@ x install nushell
 
 ## 代码洞察
 
-合计: **469,734** 行代码（覆盖前 5 种语言、共 **2178** 个文件）。
+合计: **469,733** 行代码（覆盖前 5 种语言、共 **2178** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 465,326 | 15,712 | 52,288 | 2033 |
-| Toml | 2,267 | 127 | 336 | 57 |
+| Toml | 2,266 | 128 | 336 | 57 |
 | Json | 624 | 0 | 4 | 53 |
 | Yaml | 539 | 39 | 44 | 33 |
 | Nix | 327 | 52 | 26 | 2 |
@@ -42,49 +42,49 @@ x install nushell
 
 ## 发布
 
-- **最新版本**: `0.117.0` (2026-11-10)
-- **最近提交**: 2026-12-18
+- **最新版本**: `0.118.0` (2026-12-19)
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 41,311 · **Fork**: 2,407 · **开放 issue**: 7,475 · **贡献者**: 968
+- **Star**: 41,330 · **Fork**: 2,411 · **开放 issue**: 7,478 · **贡献者**: 968
 
 ## 累计统计
 
-- **发布数**: 128 · **已合并 PR**: 9828 · **开放 PR**: 95 · **已关闭 issue**: 6867 · **开放 issue**: 608 · **提交数**: 12498
+- **发布数**: 129 · **已合并 PR**: 9829 · **开放 PR**: 117 · **已关闭 issue**: 6868 · **开放 issue**: 610 · **提交数**: 12499
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 240 | 66 | 26 | 13 | 266 |
-| last60d | 2026-10-20 | 1 | 435 | 75 | 76 | 32 | 484 |
-| 90d | 2026-09-20 | 3 | 591 | 84 | 120 | 45 | 652 |
-| last180d | 2026-06-22 | 7 | 941 | 93 | 221 | 79 | 1010 |
-| 360d | 2025-12-24 | 13 | 1593 | 95 | 483 | 146 | 1714 |
-| last720d | 2024-12-29 | 25 | 2709 | 95 | 1217 | 320 | 2746 |
+| 30d | 2026-11-20 | 1 | 233 | 87 | 26 | 15 | 214 |
+| last60d | 2026-10-21 | 2 | 428 | 97 | 77 | 34 | 453 |
+| 90d | 2026-09-21 | 4 | 588 | 106 | 120 | 47 | 618 |
+| last180d | 2026-06-23 | 8 | 940 | 115 | 222 | 80 | 985 |
+| 360d | 2025-12-25 | 14 | 1593 | 117 | 483 | 147 | 1705 |
+| last720d | 2024-12-30 | 26 | 2706 | 117 | 1216 | 321 | 2745 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nu-0.117.0-aarch64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz) | 70.5 MiB | `native/darwin/arm64` |
-| [nu-0.117.0-aarch64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.msi) | 38.3 MiB | `native/win/arm64` |
-| [nu-0.117.0-aarch64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.zip) | 51.1 MiB | `native/win/arm64` |
-| [nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz) | 84.3 MiB | `native/linux/arm64/glibc` |
-| [nu-0.117.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-musl.tar.gz) | 84.1 MiB | `native/linux/arm64/musl` |
-| [nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz) | 83.0 MiB | `native/linux/arm/glibc` |
-| [nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz) | 83.9 MiB | `native/linux/arm/musl` |
-| [nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz) | 74.7 MiB | `native/unknown` |
-| [nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz) | 71.0 MiB | `native/unknown` |
-| [nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz) | 87.7 MiB | `native/linux/riscv64/glibc` |
-| [nu-0.117.0-x86_64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-apple-darwin.tar.gz) | 72.9 MiB | `native/darwin/x64` |
-| [nu-0.117.0-x86_64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.msi) | 43.7 MiB | `native/win/x64` |
-| [nu-0.117.0-x86_64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip) | 57.3 MiB | `native/win/x64` |
-| [nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz) | 73.3 MiB | `native/linux/x64/glibc` |
-| [nu-0.117.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-musl.tar.gz) | 88.5 MiB | `native/linux/x64/musl` |
-| [SHA256SUMS](https://github.com/nushell/nushell/releases/download/0.117.0/SHA256SUMS) | 1.6 KiB | `other` |
+| [nu-0.118.0-aarch64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-apple-darwin.tar.gz) | 87.6 MiB | `native/darwin/arm64` |
+| [nu-0.118.0-aarch64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-pc-windows-msvc.msi) | 57.1 MiB | `native/win/arm64` |
+| [nu-0.118.0-aarch64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-pc-windows-msvc.zip) | 76.8 MiB | `native/win/arm64` |
+| [nu-0.118.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-gnu.tar.gz) | 105.8 MiB | `native/linux/arm64/glibc` |
+| [nu-0.118.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-musl.tar.gz) | 105.9 MiB | `native/linux/arm64/musl` |
+| [nu-0.118.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-armv7-unknown-linux-gnueabihf.tar.gz) | 106.5 MiB | `native/linux/arm/glibc` |
+| [nu-0.118.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-armv7-unknown-linux-musleabihf.tar.gz) | 107.9 MiB | `native/linux/arm/musl` |
+| [nu-0.118.0-loongarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-loongarch64-unknown-linux-gnu.tar.gz) | 91.1 MiB | `native/unknown` |
+| [nu-0.118.0-loongarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-loongarch64-unknown-linux-musl.tar.gz) | 87.2 MiB | `native/unknown` |
+| [nu-0.118.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-riscv64gc-unknown-linux-gnu.tar.gz) | 111.4 MiB | `native/linux/riscv64/glibc` |
+| [nu-0.118.0-x86_64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-apple-darwin.tar.gz) | 93.0 MiB | `native/darwin/x64` |
+| [nu-0.118.0-x86_64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.msi) | 65.8 MiB | `native/win/x64` |
+| [nu-0.118.0-x86_64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.zip) | 85.8 MiB | `native/win/x64` |
+| [nu-0.118.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-gnu.tar.gz) | 100.0 MiB | `native/linux/x64/glibc` |
+| [nu-0.118.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz) | 110.5 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS](https://github.com/nushell/nushell/releases/download/0.118.0/SHA256SUMS) | 1.6 KiB | `other` |
 
 ## 改进这些数据
 
@@ -95,4 +95,4 @@ nushell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:45:10Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:55:41Z._

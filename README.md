@@ -14,12 +14,12 @@ x install nushell
 
 ## Code insight
 
-Total: **469,734** lines of code across **2178** files in the top 5 languages.
+Total: **469,733** lines of code across **2178** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 465,326 | 15,712 | 52,288 | 2033 |
-| Toml | 2,267 | 127 | 336 | 57 |
+| Toml | 2,266 | 128 | 336 | 57 |
 | Json | 624 | 0 | 4 | 53 |
 | Yaml | 539 | 39 | 44 | 33 |
 | Nix | 327 | 52 | 26 | 2 |
@@ -42,49 +42,49 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.117.0` (2026-11-10)
-- **Last commit**: 2026-12-18
+- **Latest**: `0.118.0` (2026-12-19)
+- **Last commit**: 2026-12-19
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 41,311 · **Forks**: 2,407 · **Open issues**: 7,475 · **Contributors**: 968
+- **Stars**: 41,330 · **Forks**: 2,411 · **Open issues**: 7,478 · **Contributors**: 968
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 9828 · **Open PRs**: 95 · **Closed issues**: 6867 · **Open issues**: 608 · **Commits**: 12498
+- **Releases**: 129 · **Merged PRs**: 9829 · **Open PRs**: 117 · **Closed issues**: 6868 · **Open issues**: 610 · **Commits**: 12499
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 240 | 66 | 26 | 13 | 266 |
-| last60d | 2026-10-20 | 1 | 435 | 75 | 76 | 32 | 484 |
-| 90d | 2026-09-20 | 3 | 591 | 84 | 120 | 45 | 652 |
-| last180d | 2026-06-22 | 7 | 941 | 93 | 221 | 79 | 1010 |
-| 360d | 2025-12-24 | 13 | 1593 | 95 | 483 | 146 | 1714 |
-| last720d | 2024-12-29 | 25 | 2709 | 95 | 1217 | 320 | 2746 |
+| 30d | 2026-11-20 | 1 | 233 | 87 | 26 | 15 | 214 |
+| last60d | 2026-10-21 | 2 | 428 | 97 | 77 | 34 | 453 |
+| 90d | 2026-09-21 | 4 | 588 | 106 | 120 | 47 | 618 |
+| last180d | 2026-06-23 | 8 | 940 | 115 | 222 | 80 | 985 |
+| 360d | 2025-12-25 | 14 | 1593 | 117 | 483 | 147 | 1705 |
+| last720d | 2024-12-30 | 26 | 2706 | 117 | 1216 | 321 | 2745 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nu-0.117.0-aarch64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz) | 70.5 MiB | `native/darwin/arm64` |
-| [nu-0.117.0-aarch64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.msi) | 38.3 MiB | `native/win/arm64` |
-| [nu-0.117.0-aarch64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.zip) | 51.1 MiB | `native/win/arm64` |
-| [nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz) | 84.3 MiB | `native/linux/arm64/glibc` |
-| [nu-0.117.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-musl.tar.gz) | 84.1 MiB | `native/linux/arm64/musl` |
-| [nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz) | 83.0 MiB | `native/linux/arm/glibc` |
-| [nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz) | 83.9 MiB | `native/linux/arm/musl` |
-| [nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz) | 74.7 MiB | `native/unknown` |
-| [nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz) | 71.0 MiB | `native/unknown` |
-| [nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz) | 87.7 MiB | `native/linux/riscv64/glibc` |
-| [nu-0.117.0-x86_64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-apple-darwin.tar.gz) | 72.9 MiB | `native/darwin/x64` |
-| [nu-0.117.0-x86_64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.msi) | 43.7 MiB | `native/win/x64` |
-| [nu-0.117.0-x86_64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip) | 57.3 MiB | `native/win/x64` |
-| [nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz) | 73.3 MiB | `native/linux/x64/glibc` |
-| [nu-0.117.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-musl.tar.gz) | 88.5 MiB | `native/linux/x64/musl` |
-| [SHA256SUMS](https://github.com/nushell/nushell/releases/download/0.117.0/SHA256SUMS) | 1.6 KiB | `other` |
+| [nu-0.118.0-aarch64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-apple-darwin.tar.gz) | 87.6 MiB | `native/darwin/arm64` |
+| [nu-0.118.0-aarch64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-pc-windows-msvc.msi) | 57.1 MiB | `native/win/arm64` |
+| [nu-0.118.0-aarch64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-pc-windows-msvc.zip) | 76.8 MiB | `native/win/arm64` |
+| [nu-0.118.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-gnu.tar.gz) | 105.8 MiB | `native/linux/arm64/glibc` |
+| [nu-0.118.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-aarch64-unknown-linux-musl.tar.gz) | 105.9 MiB | `native/linux/arm64/musl` |
+| [nu-0.118.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-armv7-unknown-linux-gnueabihf.tar.gz) | 106.5 MiB | `native/linux/arm/glibc` |
+| [nu-0.118.0-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-armv7-unknown-linux-musleabihf.tar.gz) | 107.9 MiB | `native/linux/arm/musl` |
+| [nu-0.118.0-loongarch64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-loongarch64-unknown-linux-gnu.tar.gz) | 91.1 MiB | `native/unknown` |
+| [nu-0.118.0-loongarch64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-loongarch64-unknown-linux-musl.tar.gz) | 87.2 MiB | `native/unknown` |
+| [nu-0.118.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-riscv64gc-unknown-linux-gnu.tar.gz) | 111.4 MiB | `native/linux/riscv64/glibc` |
+| [nu-0.118.0-x86_64-apple-darwin.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-apple-darwin.tar.gz) | 93.0 MiB | `native/darwin/x64` |
+| [nu-0.118.0-x86_64-pc-windows-msvc.msi](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.msi) | 65.8 MiB | `native/win/x64` |
+| [nu-0.118.0-x86_64-pc-windows-msvc.zip](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-pc-windows-msvc.zip) | 85.8 MiB | `native/win/x64` |
+| [nu-0.118.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-gnu.tar.gz) | 100.0 MiB | `native/linux/x64/glibc` |
+| [nu-0.118.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz) | 110.5 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS](https://github.com/nushell/nushell/releases/download/0.118.0/SHA256SUMS) | 1.6 KiB | `other` |
 
 ## Improve this data
 
@@ -95,4 +95,4 @@ Install metadata for nushell lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:45:09Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:40Z._
