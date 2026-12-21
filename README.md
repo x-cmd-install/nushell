@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,330 · **Forks**: 2,411 · **Open issues**: 7,478 · **Contributors**: 968
+- **Stars**: 41,346 · **Forks**: 2,413 · **Open issues**: 7,480 · **Contributors**: 968
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 9829 · **Open PRs**: 117 · **Closed issues**: 6868 · **Open issues**: 610 · **Commits**: 12499
+- **Releases**: 129 · **Merged PRs**: 9829 · **Open PRs**: 151 · **Closed issues**: 6868 · **Open issues**: 612 · **Commits**: 12499
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 233 | 87 | 26 | 15 | 214 |
-| last60d | 2026-10-21 | 2 | 428 | 97 | 77 | 34 | 453 |
-| 90d | 2026-09-21 | 4 | 588 | 106 | 120 | 47 | 618 |
-| last180d | 2026-06-23 | 8 | 940 | 115 | 222 | 80 | 985 |
-| 360d | 2025-12-25 | 14 | 1593 | 117 | 483 | 147 | 1705 |
-| last720d | 2024-12-30 | 26 | 2706 | 117 | 1216 | 321 | 2745 |
+| 30d | 2026-11-21 | 1 | 229 | 123 | 26 | 17 | 214 |
+| last60d | 2026-10-22 | 2 | 423 | 133 | 76 | 36 | 453 |
+| 90d | 2026-09-22 | 4 | 583 | 141 | 119 | 49 | 618 |
+| last180d | 2026-06-24 | 8 | 929 | 148 | 222 | 82 | 985 |
+| 360d | 2025-12-26 | 14 | 1592 | 151 | 481 | 149 | 1705 |
+| last720d | 2024-12-31 | 26 | 2701 | 151 | 1212 | 323 | 2743 |
 
 ## Release assets
 
@@ -86,6 +86,20 @@ Lowest-scoring checks:
 | [nu-0.118.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/nushell/nushell/releases/download/0.118.0/nu-0.118.0-x86_64-unknown-linux-musl.tar.gz) | 110.5 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS](https://github.com/nushell/nushell/releases/download/0.118.0/SHA256SUMS) | 1.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **166** distros on [repology.org](https://repology.org/project/nushell). **10** are ✅ on the latest upstream release, **83** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.117.0` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `0.99.1` | ⚠️ outdated |
+| Nix unstable | `0.117.0` | ⚠️ outdated |
+| Void | `0.117.0` | ⚠️ outdated |
+| Alpine edge | `0.104.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.117.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nushell lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nushell` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +109,4 @@ Install metadata for nushell lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:55:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:22:25Z._
