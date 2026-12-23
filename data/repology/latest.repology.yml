@@ -1,3 +1,37 @@
+- repo: gnuguix
+  srcname: nushell
+  binname: nushell
+  visiblename: nushell
+  version: 0.103.0
+  origversion: null
+  status: outdated
+  summary: Shell with a structured approach to the command line
+- repo: nix_stable_24_05
+  srcname: nushell
+  visiblename: nushell
+  version: 0.93.0
+  origversion: null
+  status: outdated
+  summary: A modern shell written in Rust
+  maintainers:
+    - brightone@protonmail.com
+    - huyuumi.dev@gmail.com
+    - hi@joaquint.io
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: nushellFull
+  visiblename: nushell
+  version: 0.93.0
+  origversion: null
+  status: outdated
+  summary: A modern shell written in Rust
+  maintainers:
+    - brightone@protonmail.com
+    - huyuumi.dev@gmail.com
+    - hi@joaquint.io
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: nushell
   visiblename: nushell
@@ -7,15 +41,13 @@
   summary: A new type of shell
   licenses:
     - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: nushell
+- repo: homebrew
+  srcname: nushell
   visiblename: nushell
-  version: 0.100.0
-  origversion: 0.100.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
+  version: 0.118.0
+  origversion: null
+  status: newest
+  summary: Modern shell for the GitHub era
 - repo: alpine_3_19
   subrepo: community
   srcname: nushell
@@ -259,6 +291,19 @@
   origversion: 0.104.1-r1
   status: outdated
   summary: A new type of shell
+  maintainers:
+    - nibon7@163.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nushell
+  binname: nushell-doc
+  visiblename: nushell-doc
+  version: 0.104.1
+  origversion: 0.104.1-r1
+  status: outdated
+  summary: A new type of shell (documentation)
   maintainers:
     - nibon7@163.com
   licenses:
@@ -266,25 +311,12 @@
 - repo: chimera
   subrepo: user
   srcname: nushell
-  binname: nushell
-  visiblename: nushell
+  binname: nushell-plugin-formats
+  visiblename: nushell-plugin-formats
   version: 0.117.0
   origversion: 0.117.0-r1
   status: outdated
-  summary: Shell with a focus on structured data
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: nushell
-  binname: nushell-doc
-  visiblename: nushell-doc
-  version: 0.104.1
-  origversion: 0.104.1-r1
-  status: outdated
-  summary: A new type of shell (documentation)
-  maintainers:
-    - nibon7@163.com
+  summary: Shell with a focus on structured data (formats plugin)
   licenses:
     - MIT
 - repo: alpine_3_25
@@ -300,6 +332,13 @@
     - nibon7@163.com
   licenses:
     - MIT
+- repo: homebrew
+  srcname: nushell
+  visiblename: nushell
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Modern shell for the GitHub era
 - repo: alpine_edge
   subrepo: community
   srcname: nushell
@@ -398,9 +437,9 @@
   srcname: nushell
   binname: nushell
   visiblename: nushell
-  version: 0.117.0
-  origversion: 0.117.0-2
-  status: outdated
+  version: 0.118.0
+  origversion: 0.118.0-1
+  status: newest
   summary: A new type of shell
   licenses:
     - MIT
@@ -438,23 +477,23 @@
 - repo: chimera
   subrepo: user
   srcname: nushell
+  binname: nushell
+  visiblename: nushell
+  version: 0.117.0
+  origversion: 0.117.0-r1
+  status: outdated
+  summary: Shell with a focus on structured data
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: nushell
   binname: nushell-doc
   visiblename: nushell-doc
   version: 0.117.0
   origversion: 0.117.0-r1
   status: outdated
   summary: Shell with a focus on structured data (documentation)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: nushell
-  binname: nushell-plugin-formats
-  visiblename: nushell-plugin-formats
-  version: 0.117.0
-  origversion: 0.117.0-r1
-  status: outdated
-  summary: Shell with a focus on structured data (formats plugin)
   licenses:
     - MIT
 - repo: chimera
@@ -581,22 +620,6 @@
   categories:
     - app-shells
 - repo: fedora_40
-  subrepo: release
-  srcname: rust-nu
-  binnames:
-    - nu
-    - rust-nu-debuginfo
-    - rust-nu-debugsource
-  visiblename: rust-nu
-  version: 0.91.0
-  origversion: 0.91.0-1.fc40
-  status: legacy
-  summary: New type of shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: rust-nu
   binnames:
@@ -607,6 +630,22 @@
   version: 0.99.1
   origversion: 0.99.1-7.fc40
   status: outdated
+  summary: New type of shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: rust-nu
+  binnames:
+    - nu
+    - rust-nu-debuginfo
+    - rust-nu-debugsource
+  visiblename: rust-nu
+  version: 0.91.0
+  origversion: 0.91.0-1.fc40
+  status: legacy
   summary: New type of shell
   licenses:
     - MIT
@@ -725,6 +764,22 @@
   categories:
     - Unspecified
 - repo: fedora_44
+  subrepo: release
+  srcname: rust-nu
+  binnames:
+    - nu
+    - rust-nu-debuginfo
+    - rust-nu-debugsource
+  visiblename: rust-nu
+  version: 0.99.1
+  origversion: 0.99.1-16.fc44
+  status: outdated
+  summary: New type of shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
   subrepo: updates
   srcname: nushell
   binnames:
@@ -756,45 +811,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: release
-  srcname: rust-nu
-  binnames:
-    - nu
-    - rust-nu-debuginfo
-    - rust-nu-debugsource
-  visiblename: rust-nu
-  version: 0.99.1
-  origversion: 0.99.1-16.fc44
-  status: outdated
-  summary: New type of shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: homebrew
-  srcname: nushell
-  visiblename: nushell
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Modern shell for the GitHub era
-- repo: fedora_45
-  subrepo: release
-  srcname: nushell
-  binnames:
-    - nushell
-    - nushell-debuginfo
-    - nushell-debugsource
-  visiblename: nushell
-  version: 0.99.1
-  origversion: 0.99.1-8.fc45
-  status: outdated
-  summary: A new type of shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_45
   subrepo: updates
   srcname: nushell
@@ -811,6 +827,33 @@
     - MIT
   categories:
     - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: nushell
+  binnames:
+    - nushell
+    - nushell-debuginfo
+    - nushell-debugsource
+  visiblename: nushell
+  version: 0.99.1
+  origversion: 0.99.1-8.fc45
+  status: outdated
+  summary: A new type of shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: nushell
+  binname: nushell
+  visiblename: nushell
+  version: 0.118.0
+  origversion: 0.118.0-1
+  status: newest
+  summary: A new type of shell
+  licenses:
+    - MIT
 - repo: fedora_rawhide
   subrepo: development
   srcname: nushell
@@ -831,9 +874,9 @@
   srcname: shells/nushell
   binname: nushell
   visiblename: shells/nushell
-  version: 0.117.0
-  origversion: 0.117.0_1
-  status: outdated
+  version: 0.118.0
+  origversion: null
+  status: newest
   summary: New type of shell
   maintainers:
     - yuri@freebsd.org
@@ -939,21 +982,6 @@
     - ZLIB
   categories:
     - app-shells
-- repo: gnuguix
-  srcname: nushell
-  binname: nushell
-  visiblename: nushell
-  version: 0.103.0
-  origversion: null
-  status: outdated
-  summary: Shell with a structured approach to the command line
-- repo: homebrew
-  srcname: nushell
-  visiblename: nushell
-  version: 0.118.0
-  origversion: null
-  status: newest
-  summary: Modern shell for the GitHub era
 - repo: liguros_stable
   srcname: app-shells/nushell
   visiblename: app-shells/nushell
@@ -1082,9 +1110,9 @@
 - repo: liguros_develop
   srcname: app-shells/nushell
   visiblename: app-shells/nushell
-  version: 0.116.0
-  origversion: null
-  status: outdated
+  version: 0.115.1
+  origversion: 0.115.1-r1
+  status: legacy
   summary: A new type of shell, written in Rust
   maintainers:
     - zmedico@gentoo.org
@@ -1107,9 +1135,9 @@
 - repo: liguros_develop
   srcname: app-shells/nushell
   visiblename: app-shells/nushell
-  version: 0.115.1
-  origversion: null
-  status: legacy
+  version: 0.116.0
+  origversion: 0.116.0-r1
+  status: outdated
   summary: A new type of shell, written in Rust
   maintainers:
     - zmedico@gentoo.org
@@ -1189,43 +1217,6 @@
   origversion: 0.117.0-2
   status: outdated
   summary: A new type of shell
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: nushell
-  binname: nushell
-  visiblename: nushell
-  version: 0.117.0
-  origversion: 0.117.0-2
-  status: outdated
-  summary: A new type of shell
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: nushell
-  visiblename: nushell
-  version: 0.93.0
-  origversion: null
-  status: outdated
-  summary: A modern shell written in Rust
-  maintainers:
-    - brightone@protonmail.com
-    - huyuumi.dev@gmail.com
-    - hi@joaquint.io
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: nushellFull
-  visiblename: nushell
-  version: 0.93.0
-  origversion: null
-  status: outdated
-  summary: A modern shell written in Rust
-  maintainers:
-    - brightone@protonmail.com
-    - huyuumi.dev@gmail.com
-    - hi@joaquint.io
   licenses:
     - MIT
 - repo: nix_stable_24_11
@@ -1322,6 +1313,15 @@
     - ports@openbsd.org
   categories:
     - shells
+- repo: wakemeops
+  subrepo: terminal
+  binname: nushell
+  visiblename: nushell
+  version: 0.113.1
+  origversion: 0.113.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: nushell
@@ -1625,15 +1625,6 @@
   subrepo: terminal
   binname: nushell
   visiblename: nushell
-  version: 0.113.1
-  origversion: 0.113.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: nushell
-  visiblename: nushell
   version: 0.113.0
   origversion: 0.113.0-1~ops2deb
   status: legacy
@@ -1780,6 +1771,15 @@
   visiblename: nushell
   version: 0.101.0
   origversion: 0.101.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: nushell
+  visiblename: nushell
+  version: 0.100.0
+  origversion: 0.100.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -2053,12 +2053,3 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wikidata
-  srcname: Q103695637
-  visiblename: Nushell
-  version: 0.117.0
-  origversion: null
-  status: outdated
-  summary: shell with a focus on operating on structured data in the command line
-  licenses:
-    - MIT License
