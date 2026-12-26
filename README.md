@@ -14,12 +14,12 @@ x install nushell
 
 ## Code insight
 
-Total: **483,209** lines of code across **2199** files in the top 5 languages.
+Total: **485,799** lines of code across **2201** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 478,775 | 16,202 | 53,428 | 2054 |
-| Toml | 2,293 | 129 | 346 | 57 |
+| Rust | 481,359 | 16,289 | 53,666 | 2056 |
+| Toml | 2,299 | 132 | 348 | 57 |
 | Json | 624 | 0 | 4 | 53 |
 | Yaml | 539 | 39 | 44 | 33 |
 | Nix | 327 | 52 | 26 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.118.0` (2026-12-19)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-26
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 41,412 · **Forks**: 2,422 · **Open issues**: 7,486 · **Contributors**: 982
+- **Stars**: 41,418 · **Forks**: 2,422 · **Open issues**: 7,468 · **Contributors**: 980
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 10046 · **Open PRs**: 59 · **Closed issues**: 6953 · **Open issues**: 533 · **Commits**: 12716
+- **Releases**: 129 · **Merged PRs**: 10042 · **Open PRs**: 72 · **Closed issues**: 6945 · **Open issues**: 523 · **Commits**: 12755
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 409 | 46 | 30 | 15 | 491 |
-| last60d | 2026-10-26 | 2 | 616 | 49 | 83 | 24 | 730 |
-| 90d | 2026-09-26 | 4 | 780 | 53 | 127 | 42 | 895 |
-| last180d | 2026-06-28 | 8 | 1135 | 58 | 233 | 73 | 1262 |
-| 360d | 2025-12-30 | 14 | 1802 | 59 | 498 | 134 | 1982 |
-| last720d | 2025-01-04 | 26 | 2903 | 59 | 1238 | 290 | 2943 |
+| 30d | 2026-11-26 | 1 | 445 | 57 | 29 | 15 | 538 |
+| last60d | 2026-10-27 | 2 | 646 | 62 | 81 | 24 | 777 |
+| 90d | 2026-09-27 | 3 | 814 | 66 | 124 | 41 | 942 |
+| last180d | 2026-06-29 | 8 | 1172 | 71 | 232 | 68 | 1309 |
+| 360d | 2025-12-31 | 14 | 1794 | 72 | 492 | 130 | 2029 |
+| last720d | 2025-01-05 | 26 | 2896 | 72 | 1225 | 283 | 2981 |
 
 ## Release assets
 
@@ -88,7 +88,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **166** distros on [repology.org](https://repology.org/project/nushell). **15** are ✅ on the latest upstream release, **77** are ⚠️ on an older version.
+Reported by **166** distros on [repology.org](https://repology.org/project/nushell). **16** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -109,4 +109,4 @@ Install metadata for nushell lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:13Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:37:50Z._
