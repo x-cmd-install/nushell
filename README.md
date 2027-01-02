@@ -14,12 +14,12 @@ x install nushell
 
 ## Code insight
 
-Total: **501,867** lines of code across **2222** files in the top 5 languages.
+Total: **502,518** lines of code across **2222** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 497,103 | 16,761 | 55,102 | 2074 |
-| Toml | 2,310 | 131 | 349 | 57 |
+| Rust | 497,753 | 16,780 | 55,147 | 2074 |
+| Toml | 2,311 | 131 | 349 | 57 |
 | Nix | 640 | 91 | 54 | 5 |
 | Json | 624 | 0 | 4 | 53 |
 | Yaml | 539 | 39 | 44 | 33 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,511 · **Forks**: 2,431 · **Open issues**: 7,480 · **Contributors**: 987
+- **Stars**: 41,522 · **Forks**: 2,434 · **Open issues**: 7,482 · **Contributors**: 988
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 10213 · **Open PRs**: 49 · **Closed issues**: 7018 · **Open issues**: 462 · **Commits**: 12928
+- **Releases**: 129 · **Merged PRs**: 10226 · **Open PRs**: 44 · **Closed issues**: 7025 · **Open issues**: 457 · **Commits**: 12941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 589 | 29 | 38 | 15 | 713 |
-| last60d | 2026-11-02 | 2 | 782 | 40 | 83 | 22 | 936 |
-| 90d | 2026-10-03 | 3 | 960 | 42 | 126 | 40 | 1133 |
-| last180d | 2026-07-05 | 8 | 1319 | 48 | 242 | 65 | 1498 |
-| 360d | 2026-01-06 | 14 | 1951 | 49 | 502 | 118 | 2204 |
-| last720d | 2025-01-11 | 26 | 3046 | 49 | 1244 | 258 | 3125 |
+| 30d | 2026-12-03 | 1 | 595 | 29 | 37 | 16 | 728 |
+| last60d | 2026-11-03 | 2 | 789 | 38 | 84 | 22 | 951 |
+| 90d | 2026-10-04 | 3 | 967 | 39 | 126 | 40 | 1148 |
+| last180d | 2026-07-06 | 7 | 1328 | 43 | 241 | 64 | 1513 |
+| 360d | 2026-01-07 | 14 | 1952 | 44 | 504 | 118 | 2219 |
+| last720d | 2025-01-12 | 26 | 3058 | 44 | 1247 | 255 | 3131 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for nushell lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:52:31Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:08:29Z._
